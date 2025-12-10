@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Realistic Table Scene – Tony Banahene</title>
+    <style>
+        body{
+            background: #dce7f0;
+            font-family: Arial, sans-serif;
+        }
+
+        .frame{
+            width: 750px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 6px solid #222;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .title{
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .student-info{
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        /* Window */
+        .window{
+            width: 260px;
+            height: 120px;
+            margin: 10px auto 20px auto;
+            background: linear-gradient(to bottom, #87CEEB 0%, #a0d8ff 100%);
+            border: 4px solid #333;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .curtain{
+            position: absolute;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to right, #b5651d 0%, #d67c3c 100%);
+            border-radius: 0 0 5px 5px;
+            animation: curtain-open 4s ease-in-out forwards;
+        }
+
+        .curtain.left{
+            left: 0;
+        }
+
+        .curtain.right{
+            right: 0;
+        }
+
+        @keyframes curtain-open {
+            0% {width: 50%;}
+            100% {width: 0;}
+        }
+
+        /* Table */
+        .table-area{
+            position: relative;
+            width: 320px;
+            height: 180px;
+            margin: 0 auto;
+            background: linear-gradient(to bottom, #c2a476 0%, #b28c5a 100%);
+            border-radius: 6px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Table Legs */
+        .table-leg{
+            width: 18px;
+            height: 60px;
+            background: #7b593a;
+            position: absolute;
+            bottom: -60px;
+            border-radius: 3px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .leg-left{ left: 40px; }
+        .leg-right{ right: 40px; }
+
+        /* Chairs */
+        .chairs{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 15px;
+        }
+
+        .chair{
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(to bottom, #7c5533 0%, #5a3d1f 100%);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        /* Carpet */
+        .carpet{
+            width: 380px;
+            height: 80px;
+            margin: 15px auto;
+            background: radial-gradient(circle at center, #eab676 0%, #d19d5f 100%);
+            border-radius: 25px;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        /* Items on Table */
+        .item{
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            border-radius: 6px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 11px;
+            font-weight: bold;
+            color: white;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .milo{
+            background: linear-gradient(to bottom, #157014 0%, #1fa21f 100%);
+            top: 25px;
+            left: 120px;
+        }
+
+        .milk{
+            background: linear-gradient(to bottom, #86b7e7 0%, #b0d8ff 100%);
+            top: 25px;
+            right: 120px;
+            color: black;
+        }
+
+        .cup{
+            background: white;
+            border: 2px solid #ccc;
+            color: #333;
+            width: 45px;
+            height: 45px;
+        }
+
+        .cup1{ bottom: 20px; left: 95px; }
+        .cup2{ bottom: 20px; right: 95px; }
+
+        /* Labels */
+        .label{
+            position: absolute;
+            font-size: 12px;
+            font-weight: bold;
+            text-align: center;
+            width: 60px;
+        }
+
+        .milo-label{ top: 75px; left: 115px; color: #0f4d0f; }
+        .milk-label{ top: 75px; right: 115px; color: #06477f; }
+        .cup1-label{ bottom: -5px; left: 95px; color: #333; }
+        .cup2-label{ bottom: -5px; right: 95px; color: #333; }
+
+    </style>
+</head>
+<body>
+
+<div class="frame">
+    <div class="title">TABLE SCENE PROJECT</div>
+    <div class="student-info">
+        Name: <b>Tony Banahene</b><br>
+        Index No: <b>PS/CSC/22/0050</b>
+    </div>
+
+    <!-- Window -->
+    <div class="window">
+        <div class="curtain left"></div>
+        <div class="curtain right"></div>
+    </div>
+
+    <!-- Table -->
+    <div class="table-area">
+        <div class="item milo">MILO</div>
+        <div class="label milo-label">MILO Tin</div>
+
+        <div class="item milk">MILK</div>
+        <div class="label milk-label">Milk Tin</div>
+
+        <div class="item cup cup1"></div>
+        <div class="label cup1-label">Cup 1</div>
+
+        <div class="item cup cup2"></div>
+        <div class="label cup2-label">Cup 2</div>
+
+        <div class="table-leg leg-left"></div>
+        <div class="table-leg leg-right"></div>
+    </div>
+
+    <!-- Chairs -->
+    <div class="chairs">
+        <div class="chair"></div>
+        <div class="chair"></div>
+    </div>
+
+    <!-- Carpet -->
+    <div class="carpet"></div>
+
+</div>
+
+</body>
+</html>
